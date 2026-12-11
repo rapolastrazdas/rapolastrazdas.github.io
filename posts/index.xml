@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Rapolas Matas Strazdas</title>
+    <link>https://rapolastrazdas.github.io/posts/</link>
+    <description>Recent content in Posts on Rapolas Matas Strazdas</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 11 Dec 2026 21:00:00 +0200</lastBuildDate>
+    <atom:link href="https://rapolastrazdas.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mano pirmas įrašas</title>
+      <link>https://rapolastrazdas.github.io/posts/pirmas-irasas/</link>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 +0200</pubDate>
+      <guid>https://rapolastrazdas.github.io/posts/pirmas-irasas/</guid>
+      <description>&lt;p&gt;Tai mano pirmas Hugo įrašas, sukurtas laboratoriniam darbui. Žemiau yra paveiksliukas ir kodo citata.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Paveiksliukas&#34; loading=&#34;lazy&#34; src=&#34;https://rapolastrazdas.github.io/images/paveikslelis.png&#34;&gt;&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git add .
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git commit -m &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Naujas irasas&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git push origin main
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+  </channel>
+</rss>
